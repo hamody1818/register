@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Enrollment Form</title>
+</head>
+<body>
+    <h1>College Enrollment Form</h1> 
+    
+    <form action="" method="get">
+        <table cellpadding="5">
+        <tr>
+            <td><label for="firstName">First Name*</label></td>
+            <td><input type="text" id="firstName" name="firstName" required></td>
+        </tr>
+        <tr>
+            <td><label for="MiddleName">Middle Name*</label></td>
+            <td><input type="text" id="MiddleName" name="MiddleName" required></td>
+        </tr>
+        <tr>
+            <td><label for="LastName">Last Name*</label></td>
+            <td><input type="text" id="LastName" name="LastName" required></td>
+        </tr>
+        <tr>
+            <td><label for="Birthday">Birthday*</label></td>
+            <td><input type="date" id="Birthday" name="Birthday" required></td>
+        </tr>
+        <tr>
+            <td><label for="birthPlace">Birth Place*</label></td>
+            <td><input type="text" id="birthPlace" name="birthPlace" required></td>
+        </tr> 
+        <tr>
+            <td><label for="Age">Age*</label></td>
+            <td><input type="number" id="Age" name="Age" required></td>
+        </tr> 
+        <tr>
+            <td><label for="Year">Year Level*</label></td>
+            <td><select id="Year" name="Year" required>
+                <option value="">Select Year Level</option>
+                <option value="1st Year">1st Year</option>
+                <option value="2nd Year">2nd Year</option>
+                <option value="3rd Year">3rd Year</option>
+                <option value="4th Year">4th Year</option>
+            </select></td>
+        </tr>
+        <tr>
+            <td><label for="Course">Course*</label></td>
+            <td><select id="Course" name="Course" required>
+                <option value="">Select Course</option>
+                <option value="ACT">ACT (Associate in Computer Technology)</option>
+                <option value="BSOA">BSOA (Business Office Administration)</option>
+                <option value="ENTREP">ENTREP (Entrepreneurship)</option>
+                <option value="CT">CT (Computer Technology)</option>
+            </select></td>
+        </tr>
+        <tr>
+            <td><label for="Citizenship">Citizenship*</label></td>
+            <td><select id="Citizenship" name="Citizenship" required>
+                <option value="">Select Citizenship</option>
+                <option value="Filipino">Filipino</option>
+                <option value="American">American</option>
+                <option value="Canadian">Canadian</option>
+            </select></td>
+        </tr>
+        <tr>
+            <td><label for="Sex">Sex*</label></td>
+            <td><label for="male">Male</label><input type="radio" id="male" name="Sex" value="Male" required>
+            <label for="female">Female</label><input type="radio" id="female" name="Sex" value="Female" required></td>
+        </tr>
+        <tr>
+            <td><label for="CivilStatus">Civil Status*</label></td>
+            <td><select id="CivilStatus" name="CivilStatus" required>
+                <option value="">Select Civil Status</option>
+                <option value="Single">Single</option>
+                <option value="Married">Married</option>
+                <option value="WALANG PAKE SA MUNDO">WALANG PAKE SA MUNDO</option>
+            </select></td>
+        </tr>
+    </table>
+    </form>
+    
+</body>
+</html>
